@@ -1,0 +1,63 @@
+
+
+/* :root {
+    --red: red;
+}
+.box {
+    height: 400px;
+    width: 400px; */
+    /* background: linear-gradient(in oklab to right, red , white); */
+    /* background: linear-gradient(in hsl to right , red , white); */
+    /* background: radial-gradient(200px at 100px 100px, var(--red) , blue);
+    border: 1px solid white;
+} */
+
+
+
+/* :root {
+    --x: 100px;
+    --y: 100px
+}
+.box {
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(150px at var(--x) var(--y) , red , blue);
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+.video-container {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+.video-container video {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+:root {
+    --x: 100px;
+    --y: 100px;
+}
+.box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(150px at var(--x) var(--y), rgba(255, 255, 255, 0.103), rgba(0, 0, 0, 0.84));
+}
+
+
+
+
